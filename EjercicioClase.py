@@ -7,7 +7,7 @@ si es menor de edad o si es adulto mayor 65 y más'''
 salir = False
 
 while not salir:
-    Edad = int(input("Qué edad tienes? "))
+    Edad = int(input("Cuantos anios tienes? "))#se cambio esto
     if Edad > 0:
         if Edad < 18:
             print("Eres menor de edad")
